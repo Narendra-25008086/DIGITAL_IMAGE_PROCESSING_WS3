@@ -96,7 +96,8 @@ plt.imshow(image[:,:,::-1])
 plt.title("Original Image")
 ~~~
 ## Output:
-![alt text](image.png)
+<img width="657" height="401" alt="image" src="https://github.com/user-attachments/assets/5fa260f0-f638-470e-b0a5-5d31a5b489ad" />
+
 ## Code:
 ~~~
 # Apply Gaussian Blur to reduce noise
@@ -105,7 +106,8 @@ plt.imshow(blurred[:,:,::-1])
 plt.title("Gaussian Blurred")
 ~~~
 ## Output:
-![alt text](image-1.png)
+<img width="617" height="407" alt="image" src="https://github.com/user-attachments/assets/7aa1eed6-ae4f-43b1-85e6-36444748a4df" />
+
 ## Code:
 ~~~
 # Apply Canny Edge Detection
@@ -116,7 +118,8 @@ plt.imshow(edges, cmap="gray")
 plt.title("Canny Edge Detection")
 ~~~
 ## Output:
-![alt text](image-2.png)
+<img width="601" height="393" alt="image" src="https://github.com/user-attachments/assets/5dca4638-77aa-4da0-974c-e01ff89f7903" />
+
 ## Code:
 ~~~
 #Comparision of Images.
@@ -141,7 +144,8 @@ plt.tight_layout()
 plt.show()
 ~~~
 ## Output:
-![alt text](image-3.png)
+<img width="1130" height="237" alt="image" src="https://github.com/user-attachments/assets/8933d3b2-c3c6-4c46-85f7-6c99c786d742" />
+
 ## 7. Output
 
 The experiment produces three results:
